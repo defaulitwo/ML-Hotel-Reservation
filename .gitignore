@@ -220,3 +220,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 notebooks/my_notebook.ipynb
+
+# Saved ML model and pipeline artifacts (keep locally for live demo; exclude from Git & ZIP)
+artifacts/**/*.joblib
+artifacts/**/*.pkl
