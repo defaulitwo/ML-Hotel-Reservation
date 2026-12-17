@@ -1,0 +1,52 @@
+{
+  "logistic_regression": {
+    "C": 0.028888383623653185,
+    "class_weight": "balanced",
+    "penalty": "l1"
+  },
+  "decision_tree": {
+    "class_weight": "balanced",
+    "criterion": "entropy",
+    "max_depth": 8,
+    "min_samples_leaf": 2,
+    "min_samples_split": 22
+  },
+  "random_forest": {
+    "class_weight": "balanced_subsample",
+    "max_depth": 20,
+    "max_features": 0.4,
+    "min_samples_leaf": 1,
+    "min_samples_split": 9,
+    "n_estimators": 262
+  },
+  "hist_gradient_boosting": {
+    "class_weight": "balanced",
+    "l2_regularization": 0.003798214508453258,
+    "learning_rate": 0.06885185243748221,
+    "max_depth": 10,
+    "max_iter": 352,
+    "max_leaf_nodes": 75,
+    "min_samples_leaf": 26
+  },
+  "xgboost": {
+    "colsample_bytree": 0.7213062058692892,
+    "learning_rate": 0.060294276214246545,
+    "max_depth": 8,
+    "min_child_weight": 1,
+    "n_estimators": 463,
+    "reg_lambda": 2.0416470207182766,
+    "scale_pos_weight": 2.3106031052508387,
+    "subsample": 0.9895755491172309
+  },
+  "lightgbm": {
+    "class_weight": "balanced",
+    "colsample_bytree": 0.8264148841976305,
+    "learning_rate": 0.022623447882293098,
+    "max_depth": -1,
+    "min_child_samples": 38,
+    "n_estimators": 661,
+    "num_leaves": 88,
+    "reg_lambda": 0.019163329400867526,
+    "subsample": 0.7934239928173882
+  }
+}
