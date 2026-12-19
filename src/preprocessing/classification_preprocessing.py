@@ -6,7 +6,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from src.classification.classification_features import BINARY, CAT, NUM, SEED
+from src.features.classification_features import BINARY, CAT, NUM, SEED
 
 
 def build_preprocessor() -> ColumnTransformer:

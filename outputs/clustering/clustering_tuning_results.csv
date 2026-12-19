@@ -1,0 +1,39 @@
+Algorithm,Params,MinSize,Silhouette,Davies_Bouldin,TrainTime_s
+K-Means,"k=3, init=k-means++, PCA=2",8761,0.4192,0.9343,0.27
+K-Means,"k=4, init=k-means++, PCA=2",8016,0.438,0.7661,0.19
+K-Means,"k=5, init=k-means++, PCA=2",4695,0.4387,0.7455,0.25
+K-Means,"k=6, init=k-means++, PCA=2",4622,0.3873,0.8018,0.32
+GMM,"k=3, cov=full, PCA=2",8645,0.4221,0.9114,0.36
+GMM,"k=4, cov=full, PCA=2",8620,0.4351,0.7663,0.15
+GMM,"k=5, cov=full, PCA=2",6450,0.3587,0.8138,0.19
+GMM,"k=6, cov=full, PCA=2",4231,0.3792,0.7927,0.24
+GMM,"k=3, cov=tied, PCA=2",8168,0.4259,0.8902,0.16
+GMM,"k=4, cov=tied, PCA=2",6058,0.4306,0.7532,0.14
+GMM,"k=5, cov=tied, PCA=2",1428,0.3102,0.7509,0.2
+GMM,"k=6, cov=tied, PCA=2",4045,0.3571,0.7566,0.38
+GMM,"k=3, cov=diag, PCA=2",8572,0.4063,0.9847,0.09
+GMM,"k=4, cov=diag, PCA=2",8575,0.4172,0.8049,0.14
+GMM,"k=5, cov=diag, PCA=2",6127,0.3545,0.8123,0.17
+GMM,"k=6, cov=diag, PCA=2",4563,0.375,0.7975,0.17
+GMM,"k=3, cov=spherical, PCA=2",8534,0.3878,0.9986,0.17
+GMM,"k=4, cov=spherical, PCA=2",8325,0.4379,0.7579,0.1
+GMM,"k=5, cov=spherical, PCA=2",6465,0.3583,0.8124,0.14
+GMM,"k=6, cov=spherical, PCA=2",4684,0.3818,0.7939,0.15
+Agglomerative,"k=3, linkage=ward, PCA=2 (10k sample)",1652,0.4181,0.9176,1.49
+Agglomerative,"k=4, linkage=ward, PCA=2 (10k sample)",1516,0.4083,0.7809,1.44
+Agglomerative,"k=5, linkage=ward, PCA=2 (10k sample)",740,0.4077,0.7603,1.41
+Agglomerative,"k=6, linkage=ward, PCA=2 (10k sample)",740,0.3387,0.8247,1.43
+Agglomerative,"k=3, linkage=complete, PCA=2 (10k sample)",1504,0.3088,1.1492,1.48
+Agglomerative,"k=4, linkage=complete, PCA=2 (10k sample)",601,0.3012,0.944,1.45
+Agglomerative,"k=5, linkage=complete, PCA=2 (10k sample)",601,0.2882,0.9531,1.5
+Agglomerative,"k=6, linkage=complete, PCA=2 (10k sample)",601,0.3513,0.835,1.46
+Agglomerative,"k=3, linkage=average, PCA=2 (10k sample)",1,0.3637,0.7022,1.61
+Agglomerative,"k=4, linkage=average, PCA=2 (10k sample)",1,0.3801,0.775,1.62
+Agglomerative,"k=5, linkage=average, PCA=2 (10k sample)",1,0.3492,0.7562,1.61
+Agglomerative,"k=6, linkage=average, PCA=2 (10k sample)",1,0.3218,0.7365,1.62
+DBSCAN,"eps=0.12, min_samples=25, clusters=2, noise=1.9%",1076,0.4248,0.5685,0.52
+DBSCAN,"eps=0.12, min_samples=30, clusters=3, noise=2.7%",66,0.3886,0.5401,0.53
+DBSCAN,"eps=0.12, min_samples=38, clusters=3, noise=3.7%",43,0.3966,0.4902,0.52
+DBSCAN,"eps=0.15, min_samples=25, clusters=2, noise=1.0%",23,0.4173,0.4227,0.68
+DBSCAN,"eps=0.15, min_samples=30, clusters=2, noise=1.2%",1152,0.4223,0.5823,0.69
+DBSCAN,"eps=0.15, min_samples=38, clusters=2, noise=1.7%",1085,0.4211,0.5688,0.7

@@ -1,0 +1,42 @@
+[
+  {
+    "Model": "LightGBM",
+    "SearchBestCV_R2": 0.8720038225850077,
+    "SearchSeconds": 176.26126359996852,
+    "BestParams": {
+      "model__colsample_bytree": 0.8776807051588262,
+      "model__learning_rate": 0.05323360406829592,
+      "model__min_child_samples": 8,
+      "model__n_estimators": 1121,
+      "model__num_leaves": 251,
+      "model__reg_lambda": 7.556810141274429,
+      "model__subsample": 0.9100531293444458,
+      "model__subsample_freq": 1
+    }
+  },
+  {
+    "Model": "XGBoost",
+    "SearchBestCV_R2": 0.8722369015352742,
+    "SearchSeconds": 86.76379589998396,
+    "BestParams": {
+      "model__colsample_bytree": 0.6163856702151521,
+      "model__learning_rate": 0.02463975755279057,
+      "model__max_depth": 10,
+      "model__min_child_weight": 3,
+      "model__n_estimators": 866,
+      "model__reg_lambda": 8.906204386161678,
+      "model__subsample": 0.786705157299192
+    }
+  },
+  {
+    "Model": "CatBoost",
+    "SearchBestCV_R2": 0.8676461851869057,
+    "SearchSeconds": 87.76509339996846,
+    "BestParams": {
+      "model__depth": 8,
+      "model__iterations": 748,
+      "model__l2_leaf_reg": 1.5255793090045733,
+      "model__learning_rate": 0.13167868628609145
+    }
+  }
+]

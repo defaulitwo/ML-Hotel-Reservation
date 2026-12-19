@@ -1,0 +1,11 @@
+Algorithm,Stage,Preprocessing,Hyperparameters,MinSize,Silhouette,Davies_Bouldin,TrainTime_s
+K-Means,Baseline,Standard+OHE (no PCA),k=8 (default),2901,0.0962,2.1623,0.1
+GMM,Baseline,Standard+OHE (no PCA),"k=4, cov=diag",3457,0.0283,4.8024,0.35
+Agglomerative,Baseline,"Standard+OHE (no PCA, 10k)","k=2, ward (default)",2543,0.1292,2.667,2.17
+DBSCAN,Baseline,Standard+OHE (no PCA),"eps=0.2, min_samples=10",8,0.742,0.3364,0.84
+K-Means,Tuned,Yeo+Robust+OHE_Drop1+PCA(2),"k=4, k-means++, n_init=20",8016,0.438,0.7661,0.25
+GMM,Tuned,Yeo+Robust+OHE_Drop1+PCA(2),"k=4, cov=full",8620,0.4351,0.7663,0.13
+GMM,Tuned,Yeo+Robust+OHE_Drop1+PCA(2),"k=5, cov=full",6450,0.3587,0.8138,0.19
+Agglomerative,Tuned,"Yeo+Robust+OHE_Drop1+PCA(2), 10k","k=4, ward",1516,0.4083,0.7809,1.43
+Agglomerative,Tuned,"Yeo+Robust+OHE_Drop1+PCA(2), 10k","k=5, ward",740,0.4077,0.7603,1.44
+DBSCAN,Tuned,Yeo+Robust+OHE_Drop1+PCA(2),"eps=0.15, min_samples=38 (4 clusters)",1148,0.4435,0.8589,0.73

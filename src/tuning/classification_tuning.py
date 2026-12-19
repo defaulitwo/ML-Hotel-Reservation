@@ -13,8 +13,8 @@ from sklearn.model_selection import RandomizedSearchCV, StratifiedKFold, cross_v
 from sklearn.tree import DecisionTreeClassifier
 from xgboost import XGBClassifier
 
-from src.classification.classification_features import ART_DIR, N_FOLDS, OUT_DIR, SEED, load_and_split
-from src.classification.classification_preprocessing import make_pipeline
+from src.features.classification_features import ART_DIR, N_FOLDS, OUT_DIR, SEED, load_and_split
+from src.preprocessing.classification_preprocessing import make_pipeline
 
 SCORING = ["accuracy", "precision", "recall", "f1", "roc_auc"]
 REFIT_METRIC = "f1"
@@ -142,3 +142,7 @@ def run_tuning(selected_models=None):
         json.dump(best_params, f, indent=2, default=str)
 
     return summary, best_models, X_test, y_test
+
+if __name__ == "__main__":
+    summary, _, _, _ = run_tuning()
+    print(summary)

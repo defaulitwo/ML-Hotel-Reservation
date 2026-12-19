@@ -7,7 +7,7 @@ from sklearn.metrics import (
     precision_score, recall_score, roc_auc_score,
 )
 
-from src.classification.classification_features import ART_DIR, OUT_DIR, load_and_split
+from src.features.classification_features import ART_DIR, OUT_DIR, load_and_split
 
 
 def load_tuned_models() -> dict:
@@ -75,3 +75,6 @@ def load_saved_reports() -> dict:
         with open(params_path) as f:
             reports["best_params.json"] = json.load(f)
     return reports
+
+if __name__ == "__main__":
+    print(evaluate_on_test())

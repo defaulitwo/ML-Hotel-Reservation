@@ -36,7 +36,7 @@ def clean_features(df: pd.DataFrame) -> pd.DataFrame:
     X = df.reindex(columns=FEATURES).copy()
     for col in CAT:
         X[col] = X[col].astype(str).str.strip()
-    X["Agent"] = X["Agent"].str.replace(r".0$", "", regex=True)
+    X["Agent"] = X["Agent"].str.replace(r"\.0$", "", regex=True)
     X = X.replace({"nan": np.nan, "None": np.nan, "Undefined": np.nan, "NULL": np.nan})
     return X
 

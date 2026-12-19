@@ -1,0 +1,5 @@
+cluster,LeadTime,ADR,TotalNights,TotalGuests,TotalOfSpecialRequests,Count
+0,51.14,94.9,2.41,1.03,0.42,9641
+1,101.51,101.98,3.76,2.0,0.72,25360
+2,89.85,152.32,3.36,3.17,0.99,8441
+3,28.8,121.75,1.5,2.0,0.76,7773
